@@ -1,0 +1,102 @@
+# English names of Acts the way lawyers write them, the title in the library, and its year.
+civil procedure code/civil procedure (code) act/civil procedure act|मुलुकी देवानी कार्यविधि संहिता|2074
+criminal procedure code/criminal procedure (code) act/criminal procedure act|मुलुकी फौजदारी कार्यविधि संहिता|2074
+civil code/civil (code) act|मुलुकी देवानी संहिता|2074
+penal code/criminal code/penal (code) act|मुलुकी अपराध संहिता|2074
+criminal offences (sentencing and execution) act/criminal offences (determination and execution of sentence) act/sentencing act/sentencing and execution act|फौजदारी कसूर (सजाय निर्धारण तथा कार्यान्वयन) ऐन|2074
+evidence act|प्रमाण ऐन|2031
+lands act/land act/land related act/land reform act|भूमि सम्बन्धी ऐन|2021
+land revenue act|मालपोत ऐन|2034
+land (survey and measurement) act/land survey and measurement act/land survey act/land measurement act|जग्गा (नाप जाँच) ऐन|2019
+land acquisition act|जग्गा प्राप्ति ऐन|2034
+birta abolition act|बिर्ता उन्मूलन ऐन|2016
+guthi corporation act/guthi sansthan act|गुठी संस्थान ऐन|2033
+administration of justice act|न्याय प्रशासन ऐन|2073
+supreme court act|सर्वोच्च अदालत ऐन|2048
+special court act|विशेष अदालत ऐन|2059
+summary procedures act/summary procedure act|संक्षिप्त कार्यविधि ऐन|2028
+interpretation of laws act/law interpretation act/interpretation act/laws interpretation act|नेपाल कानून व्याख्या सम्बन्धी ऐन|2010
+treaty act/treaties act|नेपाल सन्धि ऐन|2047
+civil service act|निजामती सेवा ऐन|2049
+health service act|नेपाल स्वास्थ्य सेवा ऐन|2053
+corruption prevention act/prevention of corruption act/corruption act|भ्रष्टाचार निवारण ऐन|2059
+commission for the investigation of abuse of authority act/commission for investigation of abuse of authority act/ciaa act|अख्तियार दुरूपयोग अनुसन्धान आयोग ऐन|2048
+narcotic drugs (control) act/narcotic drugs control act/narcotics control act|लागू औषध (नियन्त्रण) ऐन|2033
+human trafficking and transportation (control) act/human trafficking and transportation control act/human trafficking act|मानव बेचबिखन तथा ओसारपसार (नियन्त्रण) ऐन|2064
+asset (money) laundering prevention act/assets (money) laundering prevention act/money laundering prevention act/prevention of money laundering act|सम्पत्ति शुद्धीकरण (मनी लाउन्डरिङ्ग) निवारण ऐन|2064
+organized crime prevention act/organised crime prevention act/prevention of organized crime act|सङ्गठित अपराध निवारण ऐन|2070
+banking offence and punishment act/banking offences and punishment act/banking offense and punishment act/banking offences act/banking offence act|बैङ्किङ्ग कसूर तथा सजाय ऐन|2064
+negotiable instruments act/negotiable instrument act|विनिमेय अधिकारपत्र ऐन|2034
+bank and financial institutions act/banks and financial institutions act/bafia|बैङ्क तथा वित्तीय संस्था सम्बन्धी ऐन|2073
+rastra bank act|नेपाल राष्ट्र बैङ्क ऐन|2058
+bank and financial institutions debt recovery act/debt recovery act|बैङ्क तथा वित्तीय संस्थाको ऋण असुली ऐन|2058
+foreign exchange (regulation) act/foreign exchange regulation act|विदेशी विनिमय (नियमित गर्ने) ऐन|2019
+foreign investment and technology transfer act|विदेशी लगानी तथा प्रविधि हस्तान्तरण ऐन|2075
+companies act/company act|कम्पनी ऐन|2063
+securities act|धितोपत्र सम्बन्धी ऐन|2063
+insolvency act|दामासाही सम्बन्धी ऐन|2063
+arbitration act|मध्यस्थता ऐन|2055
+industrial enterprises act/industrial enterprise act|औद्योगिक व्यवसाय ऐन|2076
+private firm registration act|प्राइभेट फर्म रजिष्ट्रेशन ऐन|2014
+partnership act|साझेदारी ऐन|2020
+cooperatives act/cooperative act/co-operatives act|सहकारी ऐन|2074
+insurance act|बीमा ऐन|2079
+income tax act|आयकर ऐन|2058
+value added tax act/vat act|मूल्य अभिवृद्धि कर ऐन|2052
+customs act|भन्सार ऐन|2082
+revenue tribunal act|राजश्व न्यायाधिकरण ऐन|2031
+revenue leakage (investigation and control) act/revenue leakage act|राजस्व चुहावट (अनुसन्धान तथा नियन्त्रण) ऐन|2052
+export import (control) act/export and import (control) act|निकासी पैठारी (नियन्त्रण) ऐन|2013
+public procurement act|सार्वजनिक खरिद ऐन|2063
+good governance (management and operation) act/good governance act|सुशासन (व्यवस्थापन तथा सञ्चालन) ऐन|2064
+labour act/labor act|श्रम ऐन|2074
+trade union act|ट्रेड यूनियन ऐन|2049
+bonus act|बोनस ऐन|2030
+foreign employment act|वैदेशिक रोजगार ऐन|2064
+patent, design and trademark act/patent, design and trade mark act/patent design and trademark act|पेटेण्ट डिजाइन र ट्रेडमार्क ऐन|2022
+copyright act|प्रतिलिपि अधिकार ऐन|2059
+electronic transactions act/electronic transaction act|विद्युतीय (इलेक्ट्रोनिक) कारोबार ऐन|2063
+consumer protection act|उपभोक्ता संरक्षण ऐन|2075
+competition promotion and market protection act|प्रतिस्पर्धा प्रवर्द्धन तथा बजार संरक्षण ऐन|2063
+black marketing and some other social offences and punishment act/black market act|कालोबजार तथा केही अन्य सामाजिक अपराध तथा सजाय ऐन|2032
+citizenship act|नेपाल नागरिकता ऐन|2063
+immigration act|अध्यागमन ऐन|2049
+passport act|राहदानी ऐन|2076
+act relating to children/children's act/childrens act/children act|बालबालिका सम्बन्धी ऐन|2075
+domestic violence (offence and punishment) act/domestic violence act|घरेलु हिंसा (कसूर र सजाय) ऐन|2066
+crime victim protection act/crime victims protection act|अपराध पीडित संरक्षण ऐन|2075
+senior citizens act|ज्येष्ठ नागरिक सम्बन्धी ऐन|2063
+right to information act|सूचनाको हक सम्बन्धी ऐन|2064
+national human rights commission act|राष्ट्रिय मानव अधिकार आयोग ऐन|2068
+legal aid act|कानूनी सहायता सम्बन्धी ऐन|2054
+notary public act|नोटरी पब्लिक सम्बन्धी ऐन|2063
+bar council act|नेपाल कानून व्यवसायी परिषद् ऐन|2050
+associations registration act/association registration act|संस्था दर्ता ऐन|2034
+education act|शिक्षा ऐन|2028
+local administration act|स्थानीय प्रशासन ऐन|2028
+local government operation act|स्थानीय सरकार सञ्चालन ऐन|2074
+police act|प्रहरी ऐन|2012
+armed police force act|सशस्त्र प्रहरी ऐन|2058
+military act/army act|सैनिक ऐन|2063
+public security act|सार्वजनिक सुरक्षा ऐन|2046
+arms and ammunition act|हातहतियार खरखजाना ऐन|2019
+motor vehicles and transport management act/vehicle and transport management act|सवारी तथा यातायात व्यवस्था ऐन|2049
+public roads act/public road act|सार्वजनिक सडक ऐन|2031
+town development act|नगर विकास ऐन|2045
+development board act/development boards act|विकास समिति ऐन|2013
+ancient monument preservation act/ancient monuments preservation act|प्राचीन स्मारक संरक्षण ऐन|2013
+parks and wildlife conservation act|राष्ट्रिय निकुञ्ज तथा वन्यजन्तु संरक्षण ऐन|2029
+forests act/forest act|वन ऐन|2076
+environment protection act|वातावरण संरक्षण ऐन|2076
+water resources act|जलस्रोत ऐन|2049
+electricity act|विद्युत ऐन|2049
+telecommunications act|दूरसञ्चार ऐन|2053
+contract act|करार ऐन|2056
+government cases act/state cases act|सरकारी मुद्दासम्बन्धी ऐन|2049
+local self-governance act/local self governance act|स्थानीय स्वायत्त शासन ऐन|2055
+civil rights act/civil liberties act|नागरिक अधिकार ऐन|2012
+supreme court rules/supreme court regulation/supreme court regulations|सर्वोच्च अदालत नियमावली|2074
+high court rules/high court regulation/high court regulations|उच्च अदालत नियमावली|2073
+district court rules/district court regulation/district court regulations|जिल्ला अदालत नियमावली|2075
+appellate court rules/appellate court regulation/appellate court regulations|पुनरावेदन अदालत नियमावली|2048
+civil service rules/civil service regulation/civil service regulations|निजामती सेवा नियमावली|2050

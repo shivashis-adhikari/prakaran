@@ -1,0 +1,12 @@
+node_modules/
+dist/
+target/
+/data/
+/src-tauri/gen/
+__pycache__/
+.pytest_cache/
+.DS_Store
+.env
+key.*
+*.log
+*.zip

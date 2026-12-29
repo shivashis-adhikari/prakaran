@@ -1,0 +1,3 @@
+{
+  "bundle": { "resources": { "../data/library.db": "library.db" } }
+}

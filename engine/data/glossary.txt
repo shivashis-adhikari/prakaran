@@ -1,0 +1,223 @@
+# Terms that mean the same thing to a lawyer but share no letters. Left of the bar: English. Right: Nepali.
+# A search for any one of them looks for all the Nepali ones.
+divorce, dissolution of marriage | सम्बन्ध विच्छेद, पारपाचुके, छोडपत्र
+partition, share of property, ancestral share, coparcenary share | अंश, अंशबण्डा, बण्डा
+coparcener, coparceners | अंशियार
+joint family | सगोल, एकासगोल, संयुक्त परिवार
+separated, separation of household | मानो छुट्टिएको, भिन्न भएको
+daughter | छोरी
+married daughter | विवाहित छोरी
+son | छोरा
+wife | पत्नी, श्रीमती, स्वास्नी
+husband | पति, लोग्ने
+widow | विधवा
+marriage | विवाह, बिहे
+bigamy, polygamy | बहुविवाह, दोस्रो विवाह
+adoption, adopted son, adopted child | धर्मपुत्र, धर्मपुत्री
+inheritance, succession | अपुताली, उत्तराधिकार, हकवाला
+will, testament | शेषपछिको बकसपत्र
+gift deed, gift | बकसपत्र, दान बकस
+alimony, maintenance | माना चामल, खर्च भराई, जीविकोपार्जन खर्च
+custody of child, child custody | बच्चाको संरक्षकत्व, नाबालकको संरक्षण, हेरचाह
+minor | नाबालक, नाबालिग
+guardian | संरक्षक, माथवर
+relationship, paternity | नाता कायम, बाबु छोरा नाता, पितृत्व
+stridhan, dowry | दाइजो, पेवा, स्त्री धन
+limitation, statute of limitations, time bar, time limit | हदम्याद, म्याद
+delay, laches, unreasonable delay | विलम्ब, अनुचित विलम्ब
+locus standi, standing | हकदैया
+jurisdiction | अधिकारक्षेत्र, क्षेत्राधिकार
+res judicata | प्राङ्न्याय, प्राङ्न्यायको सिद्धान्त
+estoppel | विबन्धन
+precedent | नजिर, सिद्धान्त
+certiorari | उत्प्रेषण
+mandamus | परमादेश
+habeas corpus | बन्दीप्रत्यक्षीकरण
+prohibition | प्रतिषेध
+quo warranto | अधिकारपृच्छा
+injunction | निषेधाज्ञा
+stay order, interim order | अन्तरिम आदेश
+writ, writ petition | रिट, रिट निवेदन
+extraordinary jurisdiction | असाधारण अधिकारक्षेत्र
+alternative remedy | वैकल्पिक उपचार
+public interest litigation, public interest | सार्वजनिक सरोकार, सार्वजनिक हक
+fundamental right, fundamental rights | मौलिक हक
+right to equality, equality | समानताको हक, समानता
+discrimination | भेदभाव
+freedom of expression, freedom of speech | विचार र अभिव्यक्ति स्वतन्त्रता, अभिव्यक्ति स्वतन्त्रता
+press freedom | प्रेस स्वतन्त्रता, सञ्चारको हक
+right to information | सूचनाको हक
+privacy, right to privacy | गोपनीयता, गोपनीयताको हक
+right to property | सम्पत्तिको हक
+right to environment, clean environment | स्वच्छ वातावरण, वातावरणको हक
+unconstitutional, ultra vires | असंवैधानिक, बाझिएको
+natural justice, principles of natural justice | प्राकृतिक न्याय, प्राकृतिक न्यायको सिद्धान्त
+opportunity to be heard, hearing | सुनुवाइको मौका, सफाइको मौका
+reasoned decision | आधार र कारण
+discretion | स्वविवेक, तजबिज
+bad faith, mala fide | बदनियत, दुराशय
+retrospective effect, retroactive | पश्चात्दर्शी, भूतलक्षी
+interpretation, statutory interpretation | व्याख्या, कानूनको व्याख्या
+murder, homicide, culpable homicide | कर्तव्य ज्यान, ज्यान मार्ने, हत्या
+accidental homicide | भवितव्य, भवितव्य ज्यान
+provocation, heat of passion | आवेश, आवेशप्रेरित, तत्काल उठेको रिस
+attempted murder, attempt to murder | ज्यान मार्ने उद्योग
+attempt | उद्योग
+self defence, self-defence, private defence | निजी रक्षा, आत्मरक्षा, ज्यानको रक्षा
+rape | जबरजस्ती करणी, बलात्कार
+attempted rape | जबरजस्ती करणी उद्योग
+incest | हाडनाता करणी
+sexual harassment | यौन दुर्व्यवहार, यौन हैरानी
+human trafficking, trafficking | मानव बेचबिखन, जीउ मास्ने बेच्ने, ओसारपसार
+theft | चोरी
+robbery | डाँका, लुटपिट
+fraud, cheating | ठगी, जालसाजी
+forgery | कीर्ते, किर्ते, सरकारी छाप दस्तखत किर्ते
+corruption | भ्रष्टाचार
+bribery, bribe | घुस, रिसवत
+illicit enrichment, disproportionate assets | गैरकानूनी सम्पत्ति आर्जन, अस्वाभाविक सम्पत्ति
+fake certificate, false certificate | नक्कली प्रमाणपत्र, झुठा प्रमाणपत्र
+money laundering | सम्पत्ति शुद्धीकरण
+drugs, narcotics, drug trafficking | लागू औषध
+arms, weapons | हातहतियार, खरखजाना
+abetment, accomplice | मतियार, दुरुत्साहन
+conspiracy | षड्यन्त्र
+confession | साबिती, सावित बयान, कसूर स्वीकार
+circumstantial evidence | परिस्थितिजन्य प्रमाण
+burden of proof | प्रमाणको भार
+benefit of doubt, beyond reasonable doubt, reasonable doubt | शङ्काको सुविधा, शंकारहित
+evidence | प्रमाण
+dying declaration | मृत्युकालीन घोषणा, मर्नुअघिको भनाइ
+hostile witness | बकपत्र प्रतिकूल, प्रतिकूल साक्षी
+witness | साक्षी, बकपत्र
+eyewitness | प्रत्यक्षदर्शी
+alibi | अन्यत्र रहेको, घटनास्थलमा नभएको
+post mortem, autopsy | शव परीक्षण, पोष्टमार्टम
+expert opinion | विशेषज्ञको राय
+intention, mens rea | मनसाय
+negligence, recklessness | लापरवाही, हेलचेक्र्याइँ
+insanity, mental illness | होस ठेगान नभएको, मानसिक सन्तुलन, मानसिक रोग
+juvenile, child offender | बालबिज्याँइँ, कानूनको विवादमा परेका बालक
+bail | धरौट, जमानत, धरौटी
+detention, pre-trial detention, remand | थुना, पुर्पक्ष
+illegal detention, unlawful detention | गैरकानूनी थुना
+imprisonment | कैद
+life imprisonment | जन्मकैद, सर्वस्वसहित जन्मकैद
+sentence, sentencing, reduction of sentence | सजाय, सजाय निर्धारण, अ.बं. १८८
+fine | जरिवाना
+double jeopardy | दोहोरो खतरा, दोहोरो सजाय
+investigation | अनुसन्धान, तहकिकात
+charge sheet, indictment | अभियोगपत्र, अभियोग दाबी
+first information report, fir | जाहेरी, जाहेरी दरखास्त
+victim | पीडित
+compensation, damages | क्षतिपूर्ति
+traffic accident, motor accident, vehicle accident | सवारी ज्यान, सवारी दुर्घटना
+domestic violence | घरेलु हिंसा
+witchcraft | बोक्सी
+untouchability, caste discrimination | छुवाछूत, जातीय भेदभाव
+cyber crime, electronic transactions | विद्युतीय कारोबार
+defamation, libel | गाली बेइज्जती, बेइज्जती
+foreign employment | वैदेशिक रोजगार
+land, plot | जग्गा, कित्ता
+encroachment, trespass | खिचोला, जग्गा मिच्ने, अतिक्रमण
+eviction | खाली गराई, निष्कासन, घर खाली
+boundary | साँध सिमाना, साँध
+possession, adverse possession | भोग, भोगचलन, भोगाधिकार
+ownership, title | हकभोग, स्वामित्व, हक कायम
+registration of land, land registration | जग्गा दर्ता
+cancel registration, void registration | दर्ता बदर, दूषित दर्ता
+transfer of ownership, mutation | नामसारी
+tenant, tenancy, tenancy right | मोही, मोहियानी हक
+landlord | जग्गाधनी, जग्गावाला
+land ceiling | हदबन्दी, हदभन्दा बढी जग्गा
+land acquisition, expropriation | जग्गा प्राप्ति, अधिग्रहण
+guthi, religious trust, endowment | गुठी, गुठी जग्गा
+easement, right of way | सुविधाभार, निकास, बाटो
+preemption, right of preemption | हकसफा
+sale deed | राजीनामा, हालैको राजीनामा
+sham sale, benami | बेनामी, देखावटी
+mortgage | दृष्टिबन्धक, भोगबन्धक, धितो बन्धक
+collateral, security | धितो
+auction | लिलाम
+loan, debt, lending | ऋण, कर्जा, लेनदेन
+promissory note, bond, tamasuk | तमसुक, कपाली तमसुक
+interest | ब्याज
+lease | लिज, बहाल
+rent | बहाल, घरभाडा, कूत
+contract, agreement | करार, सम्झौता, कबुलियत
+breach of contract | करार उल्लङ्घन, करार भङ्ग
+specific performance | करारको परिपालना, यथावत् परिपालना
+earnest money, advance, deposit | बैना, बैनाबट्टा
+force majeure | काबुबाहिरको परिस्थिति
+arbitration, arbitrator | मध्यस्थता, मध्यस्थ, मध्यस्थको निर्णय
+cheque, dishonoured cheque, cheque bounce, cheque dishonour | चेक, चेक अनादर
+negotiable instrument | विनिमेय अधिकारपत्र
+bank guarantee | बैंक जमानत, बैंक ग्यारेन्टी
+blacklist | कालोसूची
+company | कम्पनी
+shareholder, share | शेयरधनी, शेयर
+director | सञ्चालक
+liquidation, insolvency | दामासाही, लिक्विडेसन
+partnership | साझेदारी
+trademark | ट्रेडमार्क, व्यापार चिह्न
+copyright | प्रतिलिपि अधिकार
+patent, design | पेटेन्ट, डिजाइन
+insurance | बीमा
+consumer | उपभोक्ता
+tender, procurement | बोलपत्र, ठेक्का, सार्वजनिक खरिद
+income tax | आयकर
+value added tax, vat | मूल्य अभिवृद्धि कर
+customs, customs duty | भन्सार, भन्सार महसुल
+tax, taxation | कर, राजस्व
+capital gains | पुँजीगत लाभ
+employee, civil servant | कर्मचारी, निजामती कर्मचारी
+dismissal, removal from service | बर्खास्त, सेवाबाट हटाउने, अवकाश
+promotion | बढुवा
+transfer of employee | सरुवा, काज
+appointment | नियुक्ति
+pension, retirement | निवृत्तभरण, पेन्सन, अनिवार्य अवकाश
+seniority | ज्येष्ठता
+departmental action, disciplinary action | विभागीय कारबाही
+labour, worker, workman | श्रमिक, कामदार, मजदुर
+trade union | ट्रेड युनियन
+citizenship | नागरिकता
+election | निर्वाचन
+impeachment | महाभियोग
+dissolution of parliament, dissolution of house | प्रतिनिधिसभा विघटन, विघटन
+prime minister | प्रधानमन्त्री
+local level, municipality | स्थानीय तह, नगरपालिका, गाउँपालिका
+contempt of court, contempt | अदालतको अपहेलना, अपहेलना
+withdrawal of case, case withdrawal | मुद्दा फिर्ता
+pardon, clemency | माफी, आममाफी
+appeal | पुनरावेदन
+review | पुनरावलोकन
+revision, leave to revise | दोहोर्‍याई, निस्सा, मुद्दा दोहोर्‍याई हेर्ने
+execution of judgment, enforcement of judgment | फैसला कार्यान्वयन, चलन चलाई
+summons, service of process | म्याद तामेल, इतलायनामा, समाह्वान
+absence, default judgment | एकतर्फी फैसला, म्याद गुजारी
+restoration of time limit | म्याद थमाउने, गुज्रेको म्याद
+power of attorney | अख्तियारनामा, अधिकृत वारेसनामा
+attorney, representative | वारेस
+plaint, complaint | फिरादपत्र, फिराद, उजुरी
+defence statement, written statement | प्रतिउत्तर, प्रतिउत्तरपत्र
+plaintiff | वादी
+defendant, accused | प्रतिवादी, अभियुक्त
+mediation, reconciliation, compromise | मेलमिलाप, मिलापत्र
+government pleader, attorney general | सरकारी वकील, महान्यायाधिवक्ता
+lawyer, advocate | अधिवक्ता, कानून व्यवसायी
+environment, environmental impact assessment | वातावरण, वातावरणीय प्रभाव मूल्याङ्कन
+forest | वन, वन क्षेत्र
+river, sand mining | नदी, ढुङ्गा गिट्टी बालुवा
+wildlife | वन्यजन्तु
+cooperative | सहकारी
+medical negligence, malpractice | चिकित्सकीय लापरवाही, उपचारमा लापरवाही
+abortion | गर्भपतन
+surrogacy | सरोगेसी, गर्भ भाडा
+gender identity, lgbt, same sex marriage, sexual minority | लैङ्गिक तथा यौनिक अल्पसङ्ख्यक, तेस्रो लिङ्गी, समलिङ्गी
+living together | सँगै बसेको, लिभिङ टुगेदर
+torture | यातना
+extradition | सुपुर्दगी
+refugee | शरणार्थी
+disappearance, enforced disappearance | बेपत्ता
+transitional justice | सङ्क्रमणकालीन न्याय
+treaty, international law | सन्धि, अन्तर्राष्ट्रिय कानून
